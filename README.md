@@ -261,8 +261,12 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 [![GitHub](https://img.shields.io/badge/GitHub-Junaid--Ahmed--Rupok-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Junaid-Ahmed-Rupok)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sarder%20Junaid%20Ahmed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarder-junaid-ahmed-059b68240/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-My%20World-000000?style=for-the-badge&logo=firefox&logoColor=white)](https://junaid-ahmed-rupok.github.io/My-World/)
+[![Fiverr](https://img.shields.io/badge/Fiverr-Hire%20me-1DBF73?logo=fiverr&logoColor=white&style=for-the-badge)](https://www.fiverr.com/junaid_rupok)
 
 </div>
+
+**Need something like this built?** I take on similar projects (machine learning, AI chatbots, data analysis, research experiments). [Hire me on Fiverr](https://www.fiverr.com/junaid_rupok).
+
 
 ---
 
