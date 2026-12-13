@@ -9,14 +9,14 @@
 <br>
 
 [![Conference](https://img.shields.io/badge/IEEE-OMLET%202026-00629B?style=for-the-badge&logo=ieee&logoColor=white)](https://ieee.org)
-[![Paper ID](https://img.shields.io/badge/Paper%20ID-596-blueviolet?style=for-the-badge)]()
+![Paper ID](https://img.shields.io/badge/Paper%20ID-596-blueviolet?style=for-the-badge)
 [![License](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Colab](https://img.shields.io/badge/Google-Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/)
 
 [![Stars](https://img.shields.io/github/stars/Junaid-Ahmed-Rupok/A-ICF-Amortized-Invariant-Causal-Fairness?style=social)](https://github.com/Junaid-Ahmed-Rupok/A-ICF-Amortized-Invariant-Causal-Fairness/stargazers)
 [![Forks](https://img.shields.io/github/forks/Junaid-Ahmed-Rupok/A-ICF-Amortized-Invariant-Causal-Fairness?style=social)](https://github.com/Junaid-Ahmed-Rupok/A-ICF-Amortized-Invariant-Causal-Fairness/network/members)
-[![Last Commit](https://img.shields.io/github/last-commit/Junaid-Ahmed-Rupok/A-ICF-Amortized-Invariant-Causal-Fairness?style=flat-square)]()
+![Last Commit](https://img.shields.io/github/last-commit/Junaid-Ahmed-Rupok/A-ICF-Amortized-Invariant-Causal-Fairness?style=flat-square)
 
 </div>
 
